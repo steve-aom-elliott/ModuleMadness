@@ -4,8 +4,8 @@ import org.example.existing.A;
 
 public class SomeOtherClass {
     public void someOtherMethod() {
-        A.getNumber();
+        A.getNumberA();
         A temp = new A();
-        temp.getString();
+        temp.getStringA();
     }
 }

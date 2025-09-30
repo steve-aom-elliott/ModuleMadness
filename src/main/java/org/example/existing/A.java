@@ -1,10 +1,10 @@
 package org.example.existing;
 
 public class A {
-    public static Integer getNumber() {
+    public static Integer getNumberA() {
         return 42;
     }
-    public String getString() {
+    public String getStringA() {
         return "hi";
     }
 }
